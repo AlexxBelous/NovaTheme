@@ -1,16 +1,10 @@
-<?php
-// Подключаем header.php
-get_header();
-?>
-
+<?php get_header(); ?>
     <main id="primary" class="site-main">
         <div class="container">
+<!--            <div id="root"></div>-->
+            <?php if ( have_posts() ) :
 
-            <?php
-            // Проверяем, есть ли на сайте посты (или контент страницы)
-            if ( have_posts() ) :
 
-                // Начало цикла WordPress
                 while ( have_posts() ) :
                     the_post(); ?>
 
